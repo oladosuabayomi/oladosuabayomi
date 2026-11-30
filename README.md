@@ -1,4 +1,4 @@
-# Oladosu Abayomi
+# Oladosu Abayomi [Portfolio](https://oladosuabayomi.vercel.app)
 
 **Software Engineer → DevOps, AI & Security** • Full-Stack Builder • Computer Science @ Lagos State University
 
@@ -8,6 +8,7 @@
 [![Twitter / X](https://img.shields.io/badge/X-@abayomi__oladosu-000000?style=flat&logo=x&logoColor=white)](https://x.com/abayomi_oladosu)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:oladosuabayomi6@gmail.com)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@oladosuabayomi6)
+
 
 ---
 
