@@ -1,6 +1,8 @@
 # Oladosu Abayomi
 
-**Full-Stack & Creative Frontend Engineer** • Web Platform & SEO Architect • Computer Science @ Lagos State University
+**Software Engineer → DevOps, AI & Security** • Full-Stack Builder • Computer Science @ Lagos State University
+
+> Building systems that don't break and can't be broken.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oladosuabayomi)
 [![Twitter / X](https://img.shields.io/badge/X-@abayomi__oladosu-000000?style=flat&logo=x&logoColor=white)](https://x.com/abayomi_oladosu)
@@ -11,143 +13,143 @@
 
 ## About Me
 
-I engineer fast, production-grade web applications, custom backend/CMS systems, and search-optimized digital platforms that blend clean system architecture with high-converting user experiences.
+I'm a software engineer who works across the stack, shipping production web platforms, custom backends and AI-powered tools. I'm now going deeper into **DevOps, SRE and AI security**: learning how things fail in production, how to automate and monitor them, and how to secure them, including systems that use AI.
 
-```typescript
-const abayomi = {
-  location: "Lagos, Nigeria",
-  education: "B.Sc. Computer Science @ Lagos State University (4.5/5.0 GPA)",
-  roles: [
-    "Full-Stack & Frontend Engineer",
-    "Web Platform & CMS Architect",
-    "Technical SEO & Web Performance Engineer"
-  ],
-  coreStack: ["React", "Next.js", "TypeScript", "Node.js", "TailwindCSS", "Sanity CMS", "Supabase", "Firebase"],
-  systemsAndTools: ["C++17", "Chrome Extensions (MV3)", "REST APIs", "Git/GitHub"],
-  openTo: [
-    "Software Engineering Roles & Internships",
-    "Full-Stack & Frontend Product Engineering",
-    "Technical Consulting & Open Source Collaboration"
-  ]
-};
-```
+I'm also writing about it: practical notes on DevOps, reliability and AI security, mistakes included.
 
-### Recent Engineering Highlights
-- **Production Client Platforms & Custom Backends** – Architected full-stack web platforms, custom admin portals, and Sanity CMS studios ranking on **Page 1 (#1–#2) of Google**.
-- **Software Engineering Intern @ Galaxy Backbone** – Engineered **GovMail**, an enterprise sovereign email platform prototype for secure organizational communications.
-- **ALX Nigeria Hackathon Winner** – Led frontend architecture for **JechSpace** (*Most Innovative Solution Award*).
-- **GDG LASU Core Team & Hult Prize LASU** – Leading technical workshops, developer community infrastructure, and engineering registration systems for 100+ competitors.
+- **Based in:** Lagos, Nigeria
+- **Education:** B.Sc. Computer Science, Lagos State University (4.5/5.0 GPA), final year
+- **Core stack:** TypeScript, Next.js, React, Node.js, Supabase, Firebase, MongoDB, Sanity CMS
+- **AI & systems:** AI API integrations, Chrome Extensions (MV3), C++17, REST APIs
+- **Going deeper into:** DevOps, SRE & reliability, AI security
+- **Open to:** software engineering roles and internships (remote welcome), full-stack and AI product engineering, DevOps/SRE and security-minded work, collaboration and open source
+
+### Recent Highlights
+- **Production platforms with custom backends**: full-stack web platforms, custom admin portals and Sanity CMS studios, with **Page 1 (#1–#2) Google rankings** as a measurable outcome.
+- **Software Engineering Intern @ Galaxy Backbone**: built **GovMail**, a sovereign enterprise email platform prototype for secure, locally held organizational communications.
+- **ALX Nigeria Hackathon Winner**: led technical architecture for **JechSpace** (*Most Innovative Solution Award*).
+- **GDG LASU Core Team & Hult Prize LASU**: technical workshops, developer community infrastructure and registration systems for 100+ competitors.
+- **Building in public**: sharing real builds, workflows and lessons with a 1K+ community.
 
 ---
 
-## Featured Production Platforms & Case Studies
+## What I'm Focused On Now
 
-### [Emerald Empire Platform & Custom Admin Portal](https://emeraldempireengineering.com.ng/)
-**Lead Full-Stack & Technical SEO Engineer** | `React` • `Node.js` • `Custom Admin Portal` • `Technical SEO`
-
-End-to-end real estate and engineering web platform paired with a custom-built internal **Property Management Admin Portal**.
-- **Custom Backend Workflow:** Engineered a secure admin dashboard (`/eel-secure`) enabling staff to dynamically manage estates, regional listings, blog content, CSV data imports, and one-click *"Mark Sold"* inventory states.
-- **Search & Performance:** Structured semantic schema markup, Core Web Vitals optimization, and technical SEO achieving **Page 1 Google rankings** and a **+165% increase in qualified buyer inquiries**.
-
----
-
-### [Anthony Nweke — Founder, Author & Time Capital Platform](https://anthonynweke.com/)
-**Lead Web Architect, CMS & SEO Engineer** | `React` • `Sanity CMS` • `Technical SEO` • `TailwindCSS`
-
-Flagship digital platform and conversion funnel for founder, author, and executive coach Anthony Nweke (*The Time Capital Movement*).
-- **Custom Sanity CMS Studio:** Designed and deployed a tailored *Time Capital CMS* workspace managing Site & SEO Settings, Books, Articles, Coaching/Speaking Services, and Testimonials with zero developer dependency.
-- **Search Dominance:** Engineered technical and on-page SEO architecture that propelled the platform to **#2 on Google Search**.
+| Area | What I'm doing |
+|---|---|
+| **DevOps & SRE** | Studying how systems fail in production; automating deployment and monitoring; building for reliability |
+| **AI Security** | Learning how AI-powered systems get attacked and how to design them defensively |
+| **AI Engineering** | Shipping AI-integrated products (prompt tooling, AI-assisted automation) |
+| **Full-Stack Engineering** | End-to-end products: UI, APIs, databases, auth, CMS and deployment |
 
 ---
 
-### [SVT IT Consult](https://svtitconsult.com/)
-**Web Platform Engineer** | `Enterprise Web Platform` • `React` • `TailwindCSS`
+## AI & Developer Tools
 
-Enterprise web platform for **SVT IT Consult**, showcasing IFRS- and IPSAS-compliant enterprise software solutions across HR, finance, asset management, and biometrics built for African and global standards.
+### Job Autofill AI: Chrome Extension
+**Creator** | `Next.js` • `TypeScript` • `Supabase` • `Chrome Extension (Manifest V3)` • `AI API`
 
----
-
-## Selected Product Builds & Web Applications
-
-### [GovMail Infrastructure](https://govmail-gbb-eta.vercel.app/) • *Galaxy Backbone Internship Prototype*
-**Frontend & Platform Engineer** | `React` • `Enterprise UI` • `Sovereign Cloud Concept`
-
-A fully hosted, enterprise-ready email platform prototype designed to keep organizational data local and communications secure *(built as part of my internship submission at Galaxy Backbone — unofficial prototype)*.
-
----
-
-### [Oworify Marketplace](https://oworify.vercel.app/)
-**Full-Stack Product Engineer** | `React` • `Node.js` • `MongoDB` • `REST API`
-
-Verified artisan discovery and identity platform enabling households and businesses across Nigeria to discover, vet, and hire skilled professionals directly with zero middlemen.
-
----
+AI-powered Chrome extension backed by **Supabase** that auto-fills job application forms in one click from a saved candidate profile, with AI generation for custom screening questions.
 
 ### [AtomicPrompts](https://atomic-prompt-repo-client.vercel.app/)
 **Creator & Lead Engineer** | `Next.js` • `TypeScript` • `AI Workflows`
 
-Searchable, high-performance AI prompt engineering platform and directory built for developers, marketers, and teams to deploy tested AI workflows in seconds.
-
----
-
-### [RoomConnect Nigeria](https://roomconnect.vercel.app/)
-**Founder & Lead Engineer** | `React` • `Next.js` • `API Integration`
-
-Direct-to-student accommodation platform connecting Nigerian university students with verified landlords, eliminating exploitative agency fees through real-time search and responsive property browsing.
-
----
-
-### [GradeFlow](https://gradeflow-jxli.onrender.com/)
-**Full-Stack Developer** | `React` • `Next.js` • `Client-Side PDF Generation`
-
-Privacy-first 5.0-scale CGPA calculator and academic semester planner for university students with instant client-side transcript PDF export and zero server-side data retention.
-
----
-
-## Open-Source Lab & Developer Tools
-
-### Job Autofill AI — Chrome Extension
-**Creator** | `Next.js` • `TypeScript` • `Supabase` • `Chrome Extension (Manifest V3)` • `AI API`
-
-An AI-powered Chrome extension backed by **Supabase** that auto-fills job application forms in one click using your saved candidate profile—complete with integrated AI generation for custom screening questions.
-
----
+Searchable, high-performance AI prompt engineering platform and directory for developers, marketers and teams to deploy tested AI workflows in seconds.
 
 ### [Image Stego App](https://image-stego-app.vercel.app/) ([GitHub Repo](https://github.com/oladosuabayomi/image-stego-app))
 **Creator** | `JavaScript` • `Canvas API` • `Steganography` • `Vercel`
 
-Browser-based image steganography utility for encoding and decoding hidden text payloads directly inside image files using client-side pixel manipulation.
-
----
+Browser-based steganography utility for encoding and decoding hidden text payloads inside images with client-side pixel manipulation. A security-flavoured build.
 
 ### [FileOrganizer](https://github.com/oladosuabayomi/FileOrganizer) (3 GitHub Stars)
 **Developer** | `C++17` • `CLI` • `Cross-Platform`
 
-High-performance command-line utility for automated directory scanning and file organization by file type and metadata, featuring session tracking and undo functionality.
+High-performance command-line utility that scans directories and organizes files by type and metadata, with session tracking and undo.
+
+---
+
+## Production Platforms & Case Studies
+
+### [Emerald Empire Platform & Custom Admin Portal](https://emeraldempireengineering.com.ng/)
+**Lead Full-Stack Engineer** | `React` • `Node.js` • `Custom Admin Portal` • `Technical SEO`
+
+End-to-end real estate and engineering platform with a custom-built internal **Property Management Admin Portal**.
+- **Custom backend workflow:** secure admin dashboard (`/eel-secure`) for managing estates, regional listings, blog content, CSV imports and one-click *"Mark Sold"* inventory states.
+- **Performance & search:** semantic schema markup and Core Web Vitals work, delivering **Page 1 Google rankings** and a **+165% increase in qualified buyer inquiries**.
+
+### [Anthony Nweke: Founder, Author & Time Capital Platform](https://anthonynweke.com/)
+**Lead Web Architect & CMS Engineer** | `React` • `Sanity CMS` • `TailwindCSS` • `Technical SEO`
+
+Flagship platform and conversion funnel for founder, author and executive coach Anthony Nweke (*The Time Capital Movement*).
+- **Custom Sanity CMS Studio:** a tailored workspace managing site and SEO settings, books, articles, services and testimonials with zero developer dependency.
+- **Search results:** technical and on-page SEO architecture that took the platform to **#2 on Google Search**.
+
+### [SVT IT Consult](https://svtitconsult.com/)
+**Web Platform Engineer** | `React` • `TailwindCSS`
+
+Enterprise web platform showcasing IFRS- and IPSAS-compliant software across HR, finance, asset management and biometrics.
+
+---
+
+## Product Builds & Web Applications
+
+### [GovMail Infrastructure](https://govmail-gbb-eta.vercel.app/) • *Galaxy Backbone Internship Prototype*
+**Platform Engineer** | `React` • `Enterprise UI` • `Sovereign Cloud Concept`
+
+Fully hosted enterprise email platform prototype built to keep organizational data local and communications secure *(internship submission at Galaxy Backbone, an unofficial prototype)*.
+
+### [Oworify Marketplace](https://oworify.vercel.app/)
+**Full-Stack Product Engineer** | `React` • `Node.js` • `MongoDB` • `REST API`
+
+Verified artisan discovery and identity platform for households and businesses across Nigeria to find, vet and hire skilled professionals with zero middlemen.
+
+### [RoomConnect Nigeria](https://roomconnect.vercel.app/)
+**Founder & Lead Engineer** | `React` • `Next.js` • `API Integration`
+
+Direct-to-student accommodation platform connecting Nigerian students with verified landlords, cutting out agency fees through real-time search.
+
+### [GradeFlow](https://gradeflow-jxli.onrender.com/)
+**Full-Stack Developer** | `React` • `Next.js` • `Client-Side PDF Generation`
+
+Privacy-first 5.0-scale CGPA calculator and semester planner with client-side transcript PDF export and zero server-side data retention.
 
 ---
 
 ## Technical Stack
 
-**Frontend & UI Engineering**
+**Full-Stack Application Layer**
 ```text
-React • Next.js • TypeScript • JavaScript (ES6+) • TailwindCSS • Framer Motion • HTML5/CSS3
+TypeScript • JavaScript (ES6+) • React • Next.js • Node.js • TailwindCSS • Framer Motion • REST APIs
 ```
 
-**Backend, CMS & Cloud Infrastructure**
+**Data, Auth & CMS**
 ```text
-Node.js • Sanity CMS • Supabase • Firebase (Firestore & Auth) • REST APIs • MongoDB
+Supabase • Firebase (Firestore & Auth) • MongoDB • Sanity CMS
 ```
 
-**Performance, SEO & Systems**
+**AI & Systems**
 ```text
-Technical & On-Page Google SEO • Core Web Vitals Optimization • JSON-LD Schema • C++17 • Chrome Extensions
+AI API integrations • Prompt/AI workflow tooling • Chrome Extensions (MV3) • C++17
 ```
 
-**Workflow & Design**
+**DevOps, Reliability & Security (growing)**
 ```text
-Git • GitHub • Vite • Vercel • Figma • UI/UX Architecture
+Git • GitHub • Vercel • Render • Vite • Monitoring & automation • AI security fundamentals
 ```
+
+**Web Performance & SEO**
+```text
+Core Web Vitals • Technical SEO • JSON-LD Schema
+```
+
+---
+
+## Writing
+
+I document what I learn about DevOps, reliability and AI security, including the mistakes.
+
+- [Medium](https://medium.com/@oladosuabayomi6)
+- [Hashnode](https://oladosuabayomi.hashnode.dev/)
 
 ---
 
@@ -166,15 +168,14 @@ Git • GitHub • Vite • Vercel • Figma • UI/UX Architecture
 
 ## Let's Connect
 
-Whether you're hiring for a **Frontend / Full-Stack Engineering** role, looking to collaborate on open-source tools, or building a high-impact web platform:
+Hiring for a **Software Engineering** role (full-stack, AI, DevOps/SRE), open to remote work, or want to collaborate on something? Say hi.
 
 - **Email:** [oladosuabayomi6@gmail.com](mailto:oladosuabayomi6@gmail.com)
 - **LinkedIn:** [linkedin.com/in/oladosuabayomi](https://www.linkedin.com/in/oladosuabayomi)
 - **Twitter / X:** [@abayomi_oladosu](https://x.com/abayomi_oladosu)
-- **Writing:** [Medium](https://medium.com/@oladosuabayomi6) • [Hashnode](https://oladosuabayomi.hashnode.dev/)
 
 ---
 
 <div align="center">
-  <i>"Engineering high-performance web systems, one component at a time."</i>
+  <i>"Build systems that don't break and can't be broken."</i>
 </div>
